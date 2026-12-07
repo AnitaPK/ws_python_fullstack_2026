@@ -1,0 +1,40 @@
+Python programming 
+Installation 
+
+Python 
+
+.py 
+
+Python3 file.py 
+Exam Mock inteview
+Basic programming 
+OOP 
+
+Module 
+Exam Mock inteview
+
+Django => SQlite
+Exam Mock inteview
+
+1month learning 
+
+
+MySQL 
+Exam Mock inteview
+
+
+Project 
+Mock drives
+genAI 
+
+Like chatboat 
+
+ProgressSQL 
+MongoDB 
+
+Recorded sessions on erp 
+
+Assignments => 
+
+
+
